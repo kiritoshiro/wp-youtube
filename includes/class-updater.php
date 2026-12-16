@@ -71,7 +71,7 @@ final class WP_YouTube_Updater {
 		if ( ! $release ) {
 			return $update;
 		}
-		return array( 'id' => 'github.com/' . self::REPO, 'slug' => self::INFO_SLUG, 'version' => $release['version'], 'url' => $release['url'], 'package' => $release['package'], 'requires_php' => '7.4' );
+		return array( 'id' => 'github.com/' . self::REPO, 'slug' => self::INFO_SLUG, 'version' => $release['version'], 'url' => $release['url'], 'package' => $release['package'], 'requires_php' => '8.4' );
 	}
 
 	public static function details( $result, $action, $args ) {
@@ -82,7 +82,7 @@ final class WP_YouTube_Updater {
 		if ( ! $release ) {
 			return $result;
 		}
-		return (object) array( 'name' => 'WP YouTube', 'slug' => self::INFO_SLUG, 'version' => $release['version'], 'author' => 'Adventistai', 'homepage' => 'https://github.com/' . self::REPO, 'requires' => '6.4', 'requires_php' => '7.4', 'last_updated' => $release['published'], 'download_link' => $release['package'] );
+		return (object) array( 'name' => 'WP YouTube', 'slug' => self::INFO_SLUG, 'version' => $release['version'], 'author' => 'Adventistai', 'homepage' => 'https://github.com/' . self::REPO, 'requires' => '6.4', 'requires_php' => '8.4', 'last_updated' => $release['published'], 'download_link' => $release['package'] );
 	}
 
 	public static function download( $reply, $package, $upgrader ) {
